@@ -1,0 +1,4 @@
+{
+  "oldFunction": "This function is deprecated, use newFunction instead.",
+  "legacyMethod": "Avoid using legacyMethod, switch to modernMethod."
+}

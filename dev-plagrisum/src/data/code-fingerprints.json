@@ -1,0 +1,6 @@
+{
+  "forbiddenPatterns": [
+    "console\\.log\\(",
+    "eval\\("
+  ]
+}
